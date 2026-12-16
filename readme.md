@@ -19,4 +19,4 @@ Minimal reproduction for Renovate's `pep440` range updates.
 
 ## Link to the Renovate Discussion
 
-_TBD_
+https://github.com/renovatebot/renovate/discussions/49017
